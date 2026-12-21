@@ -104,3 +104,7 @@ body.worldchat #log { opacity: 0 !important; pointer-events: none; }
 #jump a:hover, #jump a.on { background: rgba(235,201,181,.18); opacity: 1; }
 #jump a.real { margin-top: 6px; opacity: .55; } #jump .jh { opacity: .35; font-size: 11px; margin-top: 6px; }
 #jumptag { position: fixed; top: 6px; left: 50%; transform: translateX(-50%); z-index: 98; font-size: 10px; letter-spacing: .06em; color: #EBC9B5; opacity: .6; pointer-events: none; }
+#deckbtn { position: fixed; right: 22px; bottom: 146px; z-index: 5; display: none; background: transparent; border: 0; padding: 4px 0; color: #F3EDE3; opacity: .5;
+  font-family: inherit; font-size: 10.5px; letter-spacing: .04em; text-align: right; cursor: pointer; }
+#deckbtn.on { display: block; }
+#deckbtn:hover { opacity: .9; }
